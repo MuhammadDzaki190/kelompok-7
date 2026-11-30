@@ -1,0 +1,343 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #171717;
+  background: #f4f4f2;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.navbar {
+  min-height: 72px;
+  padding: 0 5.2%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  border-bottom: 2px solid #999;
+  background: #f7f7f5;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  min-width: 205px;
+  color: #777;
+  font-size: 12px;
+}
+
+.brand strong {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.brand small {
+  font-size: 9px;
+  color: #999;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 4vw, 52px);
+  margin-left: auto;
+  font-size: 12px;
+  color: #686868;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.search {
+  font-size: 28px;
+}
+
+.login,
+.weather {
+  padding: 8px 20px;
+  border-radius: 20px;
+  background: #eee;
+  color: #777;
+  font-size: 12px;
+}
+
+.container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 5px 6.5% 100px;
+}
+
+.breadcrumb {
+  margin: 2px 0 28px;
+  color: #777;
+  font-size: clamp(25px, 3.15vw, 36px);
+  line-height: 1.2;
+  font-weight: 300;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(300px, .9fr);
+  column-gap: clamp(55px, 10vw, 130px);
+  align-items: start;
+}
+
+.left,
+.right {
+  min-width: 0;
+}
+
+.main-image {
+  width: min(100%, 300px);
+  aspect-ratio: 1;
+  margin: 0 auto 28px;
+}
+
+.main-image svg,
+.thumb svg,
+.map-image svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #080808;
+  stroke-width: 13;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.thumbnails {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 0 -8%;
+}
+
+.thumb {
+  aspect-ratio: 1;
+}
+
+.thumb svg {
+  stroke-width: 7;
+}
+
+.description {
+  margin-top: 48px;
+}
+
+.description h2 {
+  margin: 0 0 2px 38px;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.description p {
+  margin: 0;
+  color: #777;
+  font-size: clamp(20px, 2.45vw, 27px);
+  line-height: 1.28;
+}
+
+.facilities {
+  margin: 84px 0 0 48px;
+}
+
+.facilities h3 {
+  margin-bottom: 18px;
+  font-size: 15px;
+}
+
+.facilities ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 24px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  color: #777;
+  font-size: 13px;
+}
+
+.facilities li::before {
+  content: "✓";
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.place-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin: -58px 0 34px;
+  font-size: 13px;
+}
+
+.place-heading strong {
+  display: block;
+  margin: 0 0 7px 8px;
+}
+
+.place-heading p {
+  margin: 0;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.weather {
+  padding: 6px 22px;
+  margin-top: -3px;
+}
+
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: 39px;
+}
+
+.fact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fact h3,
+.fact p {
+  margin: 0;
+  font-size: clamp(17px, 1.9vw, 21px);
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.fact p {
+  margin-top: 3px;
+}
+
+.ticket-icon,
+.clock {
+  width: 56px;
+  flex: 0 0 56px;
+  text-align: center;
+  font-size: 55px;
+  line-height: 1;
+  color: #050505;
+}
+
+.map-text {
+  display: block;
+  margin: 48px 0 104px 8px;
+  color: #777;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.location h2 {
+  margin: 0 0 12px 8px;
+  font-size: 20px;
+  color: #777;
+  font-weight: 400;
+}
+
+.map-image {
+  width: 100%;
+  max-width: 330px;
+  aspect-ratio: 1;
+  margin: 0 auto 28px;
+}
+
+.map-image svg {
+  stroke-width: 15;
+}
+
+.map-button {
+  display: block;
+  max-width: 270px;
+  margin: 0 auto;
+  padding: 5px 12px;
+  text-align: center;
+  color: #777;
+  background: #eee;
+  font-size: 15px;
+}
+
+@media (max-width: 760px) {
+  .navbar {
+    padding: 15px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+    overflow-x: auto;
+  }
+
+  .container {
+    padding: 18px 6% 60px;
+  }
+
+  .breadcrumb {
+    font-size: clamp(25px, 6vw, 34px);
+    margin-bottom: 28px;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+    gap: 52px;
+  }
+
+  .main-image {
+    max-width: 270px;
+  }
+
+  .thumbnails {
+    margin: 0 -8%;
+    gap: 10px;
+  }
+
+  .description {
+    margin-top: 40px;
+  }
+
+  .description h2 {
+    margin-left: 15px;
+  }
+
+  .description p {
+    font-size: 20px;
+  }
+
+  .facilities {
+    margin: 45px 0 0 15px;
+  }
+
+  .place-heading {
+    margin: 0 0 28px;
+  }
+
+  .facts {
+    gap: 28px;
+  }
+
+  .map-text {
+    margin: 35px 0 45px;
+  }
+
+  .map-image {
+    max-width: 300px;
+  }
+}

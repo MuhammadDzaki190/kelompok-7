@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Destinasi Wisata Ciamis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <header>
+        <div class="logo">
+            <h4>Jelajah Ciamis</h4>
+            <p>Pesona Alam, Budaya, dan Cerita</p>
+        </div>
+
+        <nav>
+            <a href="#">Beranda</a>
+            <a href="#">Destinasi</a>
+            <a href="#">Kategori</a>
+            <a href="#">Tentang</a>
+            <a href="#">Kontak</a>
+            <a href="#" class="search-icon">⌕</a>
+            <a href="#" class="login">Login</a>
+        </nav>
+    </header>
+
+    <!-- Judul halaman -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Katalog Destinasi Wisata</h1>
+            <p>
+                Temukan berbagai destinasi wisata menarik di ciamis, dari keindahan
+                alam, warisan budaya hingga kuliner khas daerah.
+            </p>
+        </div>
+
+        <div class="hero-image">
+            <svg viewBox="0 0 100 100" aria-label="Placeholder gambar">
+                <rect x="5" y="5" width="90" height="90" rx="15"/>
+                <circle cx="70" cy="28" r="10"/>
+                <path d="M7 65 L32 42 Q40 35 49 45 L94 88"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Katalog destinasi -->
+    <main>
+        <p class="breadcrumb">Beranda &gt; Destinasi</p>
+
+        <!-- Filter -->
+        <div class="filter">
+            <input type="text" placeholder="⌕  Cari destinasi...">
+
+            <select>
+                <option>Semua kategori</option>
+                <option>Wisata Alam</option>
+                <option>Wisata Budaya</option>
+                <option>Kuliner</option>
+            </select>
+
+            <select>
+                <option>Lokasi</option>
+                <option>Ciamis</option>
+                <option>Pangandaran</option>
+            </select>
+
+            <button>Cari</button>
+        </div>
+
+        <!-- Daftar destinasi -->
+        <div class="destination-list">
+
+            <div class="destination">
+                <div class="destination-image">
+                    <svg viewBox="0 0 100 100" aria-label="Gambar Curug Tujuh Cibolang">
+                        <rect x="5" y="5" width="90" height="90" rx="15"/>
+                        <circle cx="70" cy="28" r="10"/>
+                        <path d="M7 65 L32 42 Q40 35 49 45 L94 88"/>
+                    </svg>
+                </div>
+                <h3>Curug tujuh Cibolang</h3>
+                <p>♧ <span>Cibolang, Ciamis</span></p>
+            </div>
+
+            <div class="destination">
+                <div class="destination-image">
+                    <svg viewBox="0 0 100 100" aria-label="Gambar Situ Lengkong Panjalu">
+                        <rect x="5" y="5" width="90" height="90" rx="15"/>
+                        <circle cx="70" cy="28" r="10"/>
+                        <path d="M7 65 L32 42 Q40 35 49 45 L94 88"/>
+                    </svg>
+                </div>
+                <h3>Situ Lengkong Panjalu</h3>
+                <p>♧ <span>Panjalu, Ciamis</span></p>
+            </div>
+
+            <div class="destination">
+                <div class="destination-image">
+                    <svg viewBox="0 0 100 100" aria-label="Gambar Istana Karesidenan Ciamis">
+                        <rect x="5" y="5" width="90" height="90" rx="15"/>
+                        <circle cx="70" cy="28" r="10"/>
+                        <path d="M7 65 L32 42 Q40 35 49 45 L94 88"/>
+                    </svg>
+                </div>
+                <h3>Istana Karesidenan Ciamis</h3>
+                <p>♧ <span>Ciamis</span></p>
+            </div>
+
+            <div class="destination">
+                <div class="destination-image">
+                    <svg viewBox="0 0 100 100" aria-label="Gambar Pantai Pangandaran">
+                        <rect x="5" y="5" width="90" height="90" rx="15"/>
+                        <circle cx="70" cy="28" r="10"/>
+                        <path d="M7 65 L32 42 Q40 35 49 45 L94 88"/>
+                    </svg>
+                </div>
+                <h3>Pantai Pangandaran</h3>
+                <p>♧ <span>Pangandaran</span></p>
+            </div>
+
+            <div class="destination">
+                <div class="destination-image">
+                    <svg viewBox="0 0 100 100" aria-label="Gambar Situs Karangkamulyan">
+                        <rect x="5" y="5" width="90" height="90" rx="15"/>
+                        <circle cx="70" cy="28" r="10"/>
+                        <path d="M7 65 L32 42 Q40 35 49 45 L94 88"/>
+                    </svg>
+                </div>
+                <h3>Situs KarangKamulyan</h3>
+                <p>♧ <span>Cipaku, Ciamis</span></p>
+            </div>
+
+            <div class="destination">
+                <div class="destination-image">
+                    <svg viewBox="0 0 100 100" aria-label="Gambar Nasi Liwet Ciamis">
+                        <rect x="5" y="5" width="90" height="90" rx="15"/>
+                        <circle cx="70" cy="28" r="10"/>
+                        <path d="M7 65 L32 42 Q40 35 49 45 L94 88"/>
+                    </svg>
+                </div>
+                <h3>Nasi Liwet Ciamis</h3>
+                <p>♧ <span>Ciamis</span></p>
+            </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <a href="#" class="active">1</a>
+            <a href="#">2</a>
+            <a href="#">3</a>
+            <a href="#">&gt;</a>
+        </div>
+    </main>
+
+</body>
+</html>
